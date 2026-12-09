@@ -7,6 +7,8 @@ public class Person {
 	private String name;
 	private Date dob;
 	private String address;
+	
+	public static final int AGE = 18;
 
 	public void setName(String name) {
 		this.name = name;
@@ -31,5 +33,7 @@ public class Person {
 	public void setAddress(String address) {
 		this.address = address;
 	}
+	
+	
 
 }
