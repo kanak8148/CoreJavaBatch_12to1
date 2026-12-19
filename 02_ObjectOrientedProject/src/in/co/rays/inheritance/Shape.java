@@ -1,24 +1,22 @@
 package in.co.rays.inheritance;
 
 public class Shape {
-
-	protected String color;
 	protected int boderWidth;
-
-	public String getColor() {
-		return color;
-	}
-
-	public void setColor(String color) {
-		this.color = color;
-	}
-
+	protected String colour;
 	public int getBoderWidth() {
 		return boderWidth;
 	}
-
 	public void setBoderWidth(int boderWidth) {
 		this.boderWidth = boderWidth;
 	}
+	public String getColour() {
+		return colour;
+	}
+	public void setColour(String colour) {
+		this.colour = colour;
+	}
+	
+	
+	
 
 }

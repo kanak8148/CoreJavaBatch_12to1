@@ -1,8 +1,7 @@
 package in.co.rays.inheritance;
-//Circle is chile of shape class
-//circle use all properties of shape class
-public class Circle extends Shape {
 
+public class Circle extends Shape {
+	
 	private int radius;
 
 	public int getRadius() {
@@ -13,4 +12,5 @@ public class Circle extends Shape {
 		this.radius = radius;
 	}
 
+	
 }

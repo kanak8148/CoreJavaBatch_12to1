@@ -1,16 +1,16 @@
 package in.co.rays.inheritance;
 
 public class Rectangle extends Shape {
-	
-	private int length;
+
+	private int height;
 	private int width;
 
-	public int getLength() {
-		return length;
+	public int getHeight() {
+		return height;
 	}
 
-	public void setLength(int length) {
-		this.length = length;
+	public void setHeight(int height) {
+		this.height = height;
 	}
 
 	public int getWidth() {
