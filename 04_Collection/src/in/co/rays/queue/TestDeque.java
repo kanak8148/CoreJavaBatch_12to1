@@ -14,6 +14,9 @@ public class TestDeque {
 	d.offer("Ram");
 	d.offer("Shyam");
 	d.offer(78);
-System.out.println(d);	
+System.out.println(d.remove());	
+
+
+
 	}
 }

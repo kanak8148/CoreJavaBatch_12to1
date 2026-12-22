@@ -14,11 +14,11 @@ public class TestSet {
 		s.add(null);
 		s.add(null);
 		s.add('a');
-		s.add('b');
+		s.add('f');
 		s.add('c');
 		s.add('d');
 		s.add('e');
-		s.add('f');
+		s.add('t');
 		s.add('a');
 		s.add('a');
 		s.add('a');

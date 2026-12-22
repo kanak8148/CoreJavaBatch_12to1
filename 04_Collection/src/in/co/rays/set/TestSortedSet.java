@@ -12,10 +12,10 @@ public class TestSortedSet {
 		SortedSet s = new TreeSet();
  
 		s.add('c');
-		s.add('b');
+		s.add('u');
 		s.add('a');
-		s.add('a');
-		s.add("null");
+		s.add('h');
+	//s.add("null");
 	
 
 		System.out.println(s);
