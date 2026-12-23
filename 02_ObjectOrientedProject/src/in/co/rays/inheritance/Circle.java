@@ -1,6 +1,6 @@
 package in.co.rays.inheritance;
 
-public class Circle extends Shape {
+public class Circle extends Shape   {
 	
 	private int radius;
 

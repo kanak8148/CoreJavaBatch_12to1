@@ -12,10 +12,10 @@ public class Circle extends Shape {
 		this.raidus = raidus;
 	}
 	
-	@Override
-	public void area() {
-		// TODO Auto-generated method stub
-		System.out.println("Area of circle" + Math.PI*raidus*raidus);
-	}
+@Override
+public void area() {
+	// TODO Auto-generated method stub
+	System.out.println(Math.PI*raidus*raidus);
+}
 
 }
