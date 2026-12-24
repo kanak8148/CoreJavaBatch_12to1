@@ -8,7 +8,7 @@ import java.io.PrintWriter;
 public class ReadFromKeyboard {
 	public static void main(String[] args) throws Exception {
 
-		PrintWriter out = new PrintWriter(new FileWriter("C://Users//kanak//OneDrive//Desktop//Io//temp.txt" , true));
+		PrintWriter file = new PrintWriter(new FileWriter("C://Users//kanak//OneDrive//Desktop//Io//temp.txt" , true));
 
 		System.out.println("start writing your text here....");
 
@@ -19,12 +19,12 @@ public class ReadFromKeyboard {
 		String line = in.readLine();
 
 		while (!line.equals("exit")) {
-			out.println(line); // write line in the file
+		file.println(line); // write line in the file
 			line = in.readLine(); // read next line
 		}
 
 		in.close();
-		out.close(); 
+		file.close(); 
 		kb.close();
 
 	}
