@@ -1,26 +1,30 @@
 package in.co.rays.polymorphism;
 
 public class TestBYmethodReturnType {
-
+	
 	public static void main(String[] args) {
-		Bank[] b = new Bank[3];
+		Bank[] bank = new Bank[3];
 
-		b[0] = Bank.bank(0);
-		b[1] = Bank.bank(1);
-		b[2] = Bank.bank(2);
-
-		homeLoanEnquiry(b);
-
+	bank[0]= Bank.Bank(1);
+	bank[1]= Bank.Bank(2);
+	bank[2]= Bank.Bank(3);
+	
+	
+	
+	homeloanenquiry(bank);
+	
 	}
 
-	private static void homeLoanEnquiry(Bank[] b) {
-
-		for (int i = 0; i < b.length; i++) {
-			System.out.println( b[i].getBank());
-			System.out.println(b[i].intrestRate());
+	private static void homeloanenquiry(Bank[] bank) {
+		// TODO Auto-generated method stub
+		
+		for(int i = 0 ;i < bank.length; i++) {
+			System.out.println(bank[i].getBank());
+			System.out.println(bank[i].intrestRate());
 			System.out.println("-------------------");
-
 		}
+		
 	}
 
+	
 }

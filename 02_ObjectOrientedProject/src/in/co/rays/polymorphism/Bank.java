@@ -10,18 +10,17 @@ public class Bank {
 		return "RBI";
 	}
 
-	public static Bank bank(int num) {
-		if (num == 0) {
-			return new AxisBank();
-		}
+	public static Bank Bank(int num) {
 		if (num == 1) {
-			return new ICICBank();
+			return new AxisBank();
 		}
 		if (num == 2) {
 			return new SBIBank();
 		}
+		if (num == 3) {
+			return new ICICBank();
+		}
 		return new Bank();
-		
 	}
 
 }
