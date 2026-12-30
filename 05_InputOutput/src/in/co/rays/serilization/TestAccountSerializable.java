@@ -11,7 +11,7 @@ public class TestAccountSerializable {
 
 		Account a = new Account("8877744485888", 45660.01 , 9909);
 
-		ObjectOutputStream out = new ObjectOutputStream(new FileOutputStream("C://Users//kanak//OneDrive//Desktop//IOFOlders//Account.txt"));
+		ObjectOutputStream out = new ObjectOutputStream(new FileOutputStream("C://Users//kanak//OneDrive//Desktop//image//Account.txt"));
 
 		// Convert Account class object into byte stream: serialization
 		out.writeObject(a);
@@ -19,7 +19,7 @@ public class TestAccountSerializable {
 		out.close();
 		System.out.println("object serialized successfully");
 // Agar Hamne objectInputsrem ka use kiya hai toh hame serilizable ya extranizable ko implement nahi kiya toh notserilizablexceptionn ayegiFss
-		ObjectInputStream in = new ObjectInputStream(new FileInputStream("C://Users//kanak//OneDrive//Desktop//IOFOlders//Account.txt"));
+		ObjectInputStream in = new ObjectInputStream(new FileInputStream("C://Users//kanak//OneDrive//Desktop//image//Account.txt"));
 
 		// Convert byte stream into Account class object: deserialization
 		System.out.println(in.readObject());

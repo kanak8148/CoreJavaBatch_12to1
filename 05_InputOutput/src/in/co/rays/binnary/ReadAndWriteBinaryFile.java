@@ -10,9 +10,9 @@ public class ReadAndWriteBinaryFile {
 	public static void main(String[] args) throws IOException {
 		
 		
-		String source = "C://Users//kanak//OneDrive//Desktop//image//chhotabheem.jpeg";
+		String source = "C://Users//kanak//OneDrive//Desktop//image//chhotabheem.jpg";
 
-		String target = "C://Users//kanak//OneDrive//Desktop//image//chhotabheem2.jpeg";
+		String target = "C://Users//kanak//OneDrive//Desktop//image//chhotabheem2.jpg";
 		FileInputStream in = new FileInputStream(source); // read binary
 		FileOutputStream out = new FileOutputStream(target); // write binary
 		
