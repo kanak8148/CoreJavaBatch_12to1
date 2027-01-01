@@ -1,8 +1,0 @@
-/**
- * 
- */
-/**
- * 
- */
-module ObjectOrientedProject_02 {
-}
